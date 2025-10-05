@@ -1,0 +1,7 @@
+Altitude de la tropopause, 12.5
+
+Evolution de la temperature, 294.21500128775966, -4.062100360254953, -0.41093663850820417, 0.03308256749081565, -0.0010209750433985186
+
+Hauteur caracteristique en pression, 7.5
+
+Gradient thermique de reference, -6.532

@@ -1,0 +1,33 @@
+Constante de Planck, 6.62607015e-34
+
+Vitesse de la lumiere dans le vide, 299792458
+
+Constante de Boltzmann, 1.380649e-23
+
+Pression standard, 1e5
+
+Temperature standard, 298.15
+
+Constante des gaz pafaits, 8.3144621
+
+Constante d'Avogadro, 6.02214076e23
+
+Constante de Stefan-Boltzmann, 5.670374419e-8
+
+Capacite thermique de l'air, 1e7
+
+Capacite thermique de la surface, 21e7
+
+Constante specifique de l'air, 287
+
+Chaleur de vaporisation, 2501000
+
+Chaleur specifique de l'air, 1003.5
+
+Acceleration de la pesanteur, 9.81
+
+Masse volumique de l'air sec, 1.2
+
+Rapport des constantes specifiques, 0.622
+
+Constante de Stefan-Boltzmann, 5.670374419e-08
